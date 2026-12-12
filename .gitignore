@@ -1,0 +1,15 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Данные (их не надо пушить, они есть у проверяющего)
+data/
+*.parquet
+
+# Системный мусор
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
